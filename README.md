@@ -1,9 +1,6 @@
-# STI CHAMP — Static Web Prototype
+# STI CHAMP
 
 This version uses only HTML, CSS, and JavaScript. It does not require Python, Rust, a server, or a database.
-
-## Run
-Open `index.html` in a modern browser, or publish the folder contents to GitHub Pages.
 
 ## Demo login
 - School ID: `202600123`
